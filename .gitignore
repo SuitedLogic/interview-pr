@@ -1,0 +1,6 @@
+node_modules
+.next
+.env*
+*.log
+INTERVIEWER_GUIDE.docx
+README_INTERVIEWER.md
